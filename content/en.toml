@@ -147,7 +147,7 @@ text = "A 172-parameter model diagnoses motor faults on an ESP32, and a parity t
 [open_source]
 index = "02 — Embedded systems and AI"
 title = "Electronics, firmware and machine learning"
-intro = "Open source projects built from first principles, each with its tests, continuous integration and a clear statement of what has been validated."
+intro = "Open source projects with host tests. The Arduino previews show simulations running the firmware logic."
 view = "View on GitHub"
 all_repos = "All repositories"
 boards_title = "Boards designed and assembled in Goma"
@@ -157,6 +157,60 @@ contrib_intro = "Pull requests I have opened on projects maintained by others."
 merged = "Merged"
 open = "Open"
 closed = "Closed"
+
+[[open_source.featured]]
+kind = "Instrumentation"
+name = "OLED tachometer"
+repo = "arduino-oled-tachometer"
+text = "A pulse per turn drives a filtered dial and a peak reading. A 20 ms test interval produces 3,000 rpm."
+tags = ["Arduino Uno", "SSD1306", "C++"]
+img = "tachometer"
+alt = "Simulated OLED dial at 3,000 rpm"
+
+[[open_source.featured]]
+kind = "Control systems"
+name = "Two-door tabletop model"
+repo = "arduino-dual-door-demo"
+text = "Eight states coordinate two servos. A simulated passage checks that the open commands never overlap."
+tags = ["Arduino Uno", "Servo", "C++"]
+img = "dual-door"
+alt = "Two servo commands over 13 seconds"
+
+[[open_source.featured]]
+kind = "Simulation"
+name = "Power factor simulator"
+repo = "arduino-power-factor-demo"
+text = "A simulated 7.5 s cycle sweeps the power factor from 1 to 0.70 and back. Four indicators show which thresholds were crossed."
+tags = ["Arduino Uno", "LCD", "I²C"]
+img = "power-factor"
+alt = "LCD simulation with two outputs active at 0.88"
+
+[[open_source.featured]]
+kind = "Computer vision"
+name = "Shape recognition"
+repo = "PROJET-TUTORE-LSI-IA-L1"
+text = "This teaching project classifies seven geometric shapes from their contours. The matrix compares predicted and actual classes."
+tags = ["Python", "OpenCV"]
+img = "shapes"
+alt = "Seven-class confusion matrix"
+
+[[open_source.featured]]
+kind = "Instrumentation"
+name = "Component tester"
+repo = "arduino-component-tester"
+text = "The tester selects a reference resistor to match the component. The plot shows how switching ranges reduces quantization error."
+tags = ["Arduino", "C++"]
+img = "tester"
+alt = "Relative error across three reference resistors"
+
+[[open_source.featured]]
+kind = "Electronics"
+name = "Electronics toolkit"
+repo = "electronics-toolkit"
+text = "The 555 simulation pairs output pulses with capacitor charging. The toolkit also covers resistor series and operational amplifiers."
+tags = ["Python", "NE555"]
+img = "timer555"
+alt = "Output pulses and capacitor voltage at 687 Hz"
 
 [[open_source.featured]]
 kind = "Embedded AI"

@@ -14,6 +14,13 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 # nom de sortie : (fichier source, largeurs, proportion largeur/hauteur imposée ou None)
 IMAGES = {
+    "tachometer": ("tachometer.png", (800, 400), 16 / 10),
+    "dual-door": ("dual-door.png", (800, 400), 16 / 10),
+    "power-factor": ("power-factor.png", (800, 400), 16 / 10),
+    "shapes": ("shapes.png", (800, 400), 16 / 10),
+    "tester": ("tester.png", (800, 400), 16 / 10),
+    "timer555": ("timer555.png", (800, 400), 16 / 10),
+
     "mwangaza-site": ("mwangaza-desktop.png", (1200, 720), None),
     "mwangaza-site-mobile": ("mwangaza-mobile.png", (390, 260), None),
     "mwangaza-cash-desk": ("mz-gestion-caisse-encaissement.webp", (1184, 592), None),
@@ -49,6 +56,8 @@ def fit(im: Image.Image, ratio: float) -> Image.Image:
 
 
 for name, (src, widths, ratio) in IMAGES.items():
+    if len(sys.argv) > 2 and name not in sys.argv[2:]:
+        continue
     im = Image.open(SRC / src).convert("RGB")
     if ratio:
         im = fit(im, ratio)

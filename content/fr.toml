@@ -147,7 +147,7 @@ text = "Un modèle de 172 paramètres diagnostique les pannes d'un moteur sur un
 [open_source]
 index = "02 — Systèmes embarqués et IA"
 title = "Électronique, firmware et apprentissage automatique"
-intro = "Des projets open source construits à partir des principes de base, chacun avec ses tests, son intégration continue et ce qui a été validé."
+intro = "Des projets open source avec leurs essais sur ordinateur. Les captures Arduino montrent des simulations réalisées avec le code embarqué."
 view = "Voir sur GitHub"
 all_repos = "Tous les dépôts"
 boards_title = "Cartes conçues et assemblées à Goma"
@@ -157,6 +157,60 @@ contrib_intro = "Les pull requests que j'ai proposées à des projets tenus par 
 merged = "Fusionnée"
 open = "Ouverte"
 closed = "Fermée"
+
+[[open_source.featured]]
+kind = "Instrumentation"
+name = "Tachymètre OLED"
+repo = "arduino-oled-tachometer"
+text = "Un capteur fournit une impulsion par tour. Le cadran affiche la vitesse filtrée et conserve le maximum. Le test simule 3 000 tr/min avec une période de 20 ms."
+tags = ["Arduino Uno", "SSD1306", "C++"]
+img = "tachometer"
+alt = "Cadran simulé à 3 000 tr/min"
+
+[[open_source.featured]]
+kind = "Automatisme"
+name = "Maquette de sas"
+repo = "arduino-dual-door-demo"
+text = "Huit états coordonnent deux servomoteurs. Le test rejoue un passage et vérifie que les commandes d’ouverture ne se chevauchent jamais."
+tags = ["Arduino Uno", "Servo", "C++"]
+img = "dual-door"
+alt = "Chronogramme des deux commandes sur 13 secondes"
+
+[[open_source.featured]]
+kind = "Simulation"
+name = "Facteur de puissance"
+repo = "arduino-power-factor-demo"
+text = "Un cycle simulé de 7,5 s fait varier le cos φ de 1 à 0,70 puis le ramène à 1. Quatre indicateurs montrent les seuils franchis."
+tags = ["Arduino Uno", "LCD", "I²C"]
+img = "power-factor"
+alt = "Afficheur simulé à 0,88 avec deux sorties actives"
+
+[[open_source.featured]]
+kind = "Vision"
+name = "Reconnaissance de formes"
+repo = "PROJET-TUTORE-LSI-IA-L1"
+text = "Ce projet pédagogique classe sept formes géométriques à partir de leurs contours. La matrice compare les classes réelles et prédites."
+tags = ["Python", "OpenCV"]
+img = "shapes"
+alt = "Matrice de confusion des sept formes"
+
+[[open_source.featured]]
+kind = "Métrologie"
+name = "Testeur de composants"
+repo = "arduino-component-tester"
+text = "Le testeur choisit une résistance de référence adaptée au composant. Le graphique montre comment ce choix réduit l’erreur de quantification."
+tags = ["Arduino", "C++"]
+img = "tester"
+alt = "Erreur relative pour trois résistances de référence"
+
+[[open_source.featured]]
+kind = "Électronique"
+name = "Calculs électroniques"
+repo = "electronics-toolkit"
+text = "Le simulateur du NE555 relie le signal de sortie à la charge du condensateur. Les outils couvrent aussi les séries de résistances et les amplificateurs opérationnels."
+tags = ["Python", "NE555"]
+img = "timer555"
+alt = "Signal de sortie et tension du condensateur à 687 Hz"
 
 [[open_source.featured]]
 kind = "IA embarquée"

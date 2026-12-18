@@ -127,8 +127,68 @@
 </section>
 <section class="section" id="open-source" aria-labelledby="open-source-title">
   <div class="container">
-    <div class="section-head"><p class="section-index">02 — Embedded systems and AI</p><h2 id="open-source-title">Electronics, firmware and machine learning</h2><p>Open source projects built from first principles, each with its tests, continuous integration and a clear statement of what has been validated.</p></div>
+    <div class="section-head"><p class="section-index">02 — Embedded systems and AI</p><h2 id="open-source-title">Electronics, firmware and machine learning</h2><p>Open source projects with host tests. The Arduino previews show simulations running the firmware logic.</p></div>
     <div class="projects">
+<a class="project" href="https://github.com/GUELORD-MWENDERWA/arduino-oled-tachometer">
+  <div class="project-figure"><img src="assets/img/tachometer-800.webp" srcset="assets/img/tachometer-400.webp 400w, assets/img/tachometer-800.webp 800w" sizes="(min-width: 1024px) 380px, (min-width: 768px) 46vw, 92vw" width="800" height="500" alt="Simulated OLED dial at 3,000 rpm" loading="lazy" decoding="async"></div>
+  <div class="project-body">
+    <span class="project-kind">Instrumentation</span>
+    <h3>OLED tachometer</h3>
+    <p>A pulse per turn drives a filtered dial and a peak reading. A 20 ms test interval produces 3,000 rpm.</p>
+    <div class="chips"><span class="chip">Arduino Uno</span><span class="chip">SSD1306</span><span class="chip">C++</span></div>
+    <span class="project-cta">View on GitHub<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></svg></span>
+  </div>
+</a>
+<a class="project" href="https://github.com/GUELORD-MWENDERWA/arduino-dual-door-demo">
+  <div class="project-figure"><img src="assets/img/dual-door-800.webp" srcset="assets/img/dual-door-400.webp 400w, assets/img/dual-door-800.webp 800w" sizes="(min-width: 1024px) 380px, (min-width: 768px) 46vw, 92vw" width="800" height="500" alt="Two servo commands over 13 seconds" loading="lazy" decoding="async"></div>
+  <div class="project-body">
+    <span class="project-kind">Control systems</span>
+    <h3>Two-door tabletop model</h3>
+    <p>Eight states coordinate two servos. A simulated passage checks that the open commands never overlap.</p>
+    <div class="chips"><span class="chip">Arduino Uno</span><span class="chip">Servo</span><span class="chip">C++</span></div>
+    <span class="project-cta">View on GitHub<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></svg></span>
+  </div>
+</a>
+<a class="project" href="https://github.com/GUELORD-MWENDERWA/arduino-power-factor-demo">
+  <div class="project-figure"><img src="assets/img/power-factor-800.webp" srcset="assets/img/power-factor-400.webp 400w, assets/img/power-factor-800.webp 800w" sizes="(min-width: 1024px) 380px, (min-width: 768px) 46vw, 92vw" width="800" height="500" alt="LCD simulation with two outputs active at 0.88" loading="lazy" decoding="async"></div>
+  <div class="project-body">
+    <span class="project-kind">Simulation</span>
+    <h3>Power factor simulator</h3>
+    <p>A simulated 7.5 s cycle sweeps the power factor from 1 to 0.70 and back. Four indicators show which thresholds were crossed.</p>
+    <div class="chips"><span class="chip">Arduino Uno</span><span class="chip">LCD</span><span class="chip">I²C</span></div>
+    <span class="project-cta">View on GitHub<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></svg></span>
+  </div>
+</a>
+<a class="project" href="https://github.com/GUELORD-MWENDERWA/PROJET-TUTORE-LSI-IA-L1">
+  <div class="project-figure"><img src="assets/img/shapes-800.webp" srcset="assets/img/shapes-400.webp 400w, assets/img/shapes-800.webp 800w" sizes="(min-width: 1024px) 380px, (min-width: 768px) 46vw, 92vw" width="800" height="500" alt="Seven-class confusion matrix" loading="lazy" decoding="async"></div>
+  <div class="project-body">
+    <span class="project-kind">Computer vision</span>
+    <h3>Shape recognition</h3>
+    <p>This teaching project classifies seven geometric shapes from their contours. The matrix compares predicted and actual classes.</p>
+    <div class="chips"><span class="chip">Python</span><span class="chip">OpenCV</span></div>
+    <span class="project-cta">View on GitHub<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></svg></span>
+  </div>
+</a>
+<a class="project" href="https://github.com/GUELORD-MWENDERWA/arduino-component-tester">
+  <div class="project-figure"><img src="assets/img/tester-800.webp" srcset="assets/img/tester-400.webp 400w, assets/img/tester-800.webp 800w" sizes="(min-width: 1024px) 380px, (min-width: 768px) 46vw, 92vw" width="800" height="500" alt="Relative error across three reference resistors" loading="lazy" decoding="async"></div>
+  <div class="project-body">
+    <span class="project-kind">Instrumentation</span>
+    <h3>Component tester</h3>
+    <p>The tester selects a reference resistor to match the component. The plot shows how switching ranges reduces quantization error.</p>
+    <div class="chips"><span class="chip">Arduino</span><span class="chip">C++</span></div>
+    <span class="project-cta">View on GitHub<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></svg></span>
+  </div>
+</a>
+<a class="project" href="https://github.com/GUELORD-MWENDERWA/electronics-toolkit">
+  <div class="project-figure"><img src="assets/img/timer555-800.webp" srcset="assets/img/timer555-400.webp 400w, assets/img/timer555-800.webp 800w" sizes="(min-width: 1024px) 380px, (min-width: 768px) 46vw, 92vw" width="800" height="500" alt="Output pulses and capacitor voltage at 687 Hz" loading="lazy" decoding="async"></div>
+  <div class="project-body">
+    <span class="project-kind">Electronics</span>
+    <h3>Electronics toolkit</h3>
+    <p>The 555 simulation pairs output pulses with capacitor charging. The toolkit also covers resistor series and operational amplifiers.</p>
+    <div class="chips"><span class="chip">Python</span><span class="chip">NE555</span></div>
+    <span class="project-cta">View on GitHub<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></svg></span>
+  </div>
+</a>
 <a class="project" href="https://github.com/GUELORD-MWENDERWA/edge-ai-motor-fault-detector">
   <div class="project-figure"><img src="assets/img/edge-ai-800.webp" srcset="assets/img/edge-ai-400.webp 400w, assets/img/edge-ai-800.webp 800w" sizes="(min-width: 1024px) 380px, (min-width: 768px) 46vw, 92vw" width="800" height="500" alt="Confusion matrix: 799 of 800 unseen windows classified correctly" loading="lazy" decoding="async"></div>
   <div class="project-body">
