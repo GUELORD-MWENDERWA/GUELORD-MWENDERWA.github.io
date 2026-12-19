@@ -14,6 +14,15 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 # nom de sortie : (fichier source, largeurs, proportion largeur/hauteur imposée ou None)
 IMAGES = {
+    "bell-app-en": ("bell-app-en.png", (1440, 800, 400), 16 / 10),
+    "bell-app-fr": ("bell-app-fr.png", (1440, 800, 400), 16 / 10),
+    "bell-mobile-en": ("bell-mobile-en.png", (1440, 800, 400), 16 / 10),
+    "bell-mobile-fr": ("bell-mobile-fr.png", (1440, 800, 400), 16 / 10),
+    "pcb-lavage": ("pcb-lavage.png", (1440, 800, 400), 16 / 10),
+    "pcb-sirene": ("pcb-sirene.png", (1440, 800, 400), 16 / 10),
+    "wash-cycle": ("wash-cycle.png", (1440, 800, 400), 16 / 10),
+    "wash-options": ("wash-options.png", (1440, 800, 400), 16 / 10),
+
     "tachometer": ("tachometer.png", (800, 400), 16 / 10),
     "dual-door": ("dual-door.png", (800, 400), 16 / 10),
     "power-factor": ("power-factor.png", (800, 400), 16 / 10),

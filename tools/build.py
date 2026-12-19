@@ -228,6 +228,27 @@ def highlights(c: dict) -> str:
 </section>"""
 
 
+def dtms_gallery(c: dict, base: str) -> str:
+    g = c["dtms_gallery"]
+    cards = "".join(f"""
+<a class="project" href="{base}assets/img/{p["img"]}-1440.webp">
+  <div class="project-figure">{picture(base, p["img"], p["alt"], "(min-width: 1024px) 380px, (min-width: 768px) 46vw, 92vw")}</div>
+  <div class="project-body">
+    <h3>{e(p["name"])}</h3>
+    <p>{e(p["text"])}</p>
+    <div class="chips">{"".join(f'<span class="chip">{e(t)}</span>' for t in p["tags"])}</div>
+    <span class="project-cta">{e(g["expand"])}{icon("arrow-up-right")}</span>
+  </div>
+</a>""" for p in g["items"])
+    return f"""
+<section class="section" id="dtms-hardware" aria-labelledby="dtms-hardware-title">
+  <div class="container">
+    {section_head(g["index"], g["title"], g["intro"], "dtms-hardware-title")}
+    <div class="projects">{cards}</div>
+  </div>
+</section>"""
+
+
 def open_source(c: dict, base: str, contributions: list[dict]) -> str:
     o = c["open_source"]
     cards = "".join(f"""
@@ -436,6 +457,7 @@ def page(c: dict, base: str, contributions: list[dict]) -> str:
         + '\n<main id="main">'
         + hero(c, base)
         + work(c, base)
+        + dtms_gallery(c, base)
         + open_source(c, base, contributions)
         + highlights(c)
         + teaching(c)

@@ -144,6 +144,54 @@ project = "Edge AI"
 title = "Un réseau de neurones sur un microcontrôleur"
 text = "Un modèle de 172 paramètres diagnostique les pannes d'un moteur sur un ESP32, et un test de parité prouve que le firmware calcule ce que le modèle a appris en Python."
 
+[dtms_gallery]
+index = "Atelier de Goma"
+title = "Cartes et interfaces réalisées avec DTMS"
+intro = "Avec l’équipe de DTMS à Goma, j’ai participé à la conception et à la réalisation de ces circuits imprimés et de leurs interfaces. Les vues KiCad, les captures de démonstration et les simulations LCD illustrent notre travail. Le code et les fichiers de conception restent privés."
+expand = "Agrandir la vue"
+
+[[dtms_gallery.items]]
+name = "Sirène automatique Pro"
+text = "Carte double face de 144 × 104 mm. L’ESP32 conserve le programme des sonneries et l’horloge DS3231 donne l’heure même sans connexion Internet."
+tags = ["KiCad", "ESP32", "DS3231"]
+img = "pcb-sirene"
+alt = "Rendu en perspective du circuit de la sirène, vu côté composants"
+
+[[dtms_gallery.items]]
+name = "Pilotage de la sirène"
+text = "Depuis le tableau de bord, la direction voit la prochaine sonnerie, peut suspendre la journée ou décaler les horaires en cas d’imprévu."
+tags = ["PWA", "Firebase"]
+img = "bell-app-fr"
+alt = "Tableau de bord de démonstration avec les sonneries du jour et les commandes"
+
+[[dtms_gallery.items]]
+name = "Planning sur téléphone"
+text = "Un changement d’horaire peut concerner une seule journée ou toute une période. Le calendrier permet de gérer les congés sans modifier la semaine habituelle."
+tags = ["PWA", "Mobile"]
+img = "bell-mobile-fr"
+alt = "Vues mobiles du tableau de bord, des horaires et du calendrier scolaire"
+
+[[dtms_gallery.items]]
+name = "Carte de lavage automatique"
+text = "Sur cette carte simple face, un ESP32 commande le tapis, les brosses, les pompes et le ventilateur. Trois capteurs à ultrasons suivent le passage du véhicule."
+tags = ["KiCad", "ESP32", "HC-SR04"]
+img = "pcb-lavage"
+alt = "Rendu de la carte de lavage avec la découpe prévue pour l’afficheur"
+
+[[dtms_gallery.items]]
+name = "Suivi du lavage"
+text = "Quatre lignes guident l’utilisateur du placement de la voiture au retour du tapis. La distance, le temps restant et la commande d’arrêt restent lisibles à chaque étape utile."
+tags = ["LCD 20×4", "C++"]
+img = "wash-cycle"
+alt = "Simulation de l’accueil, de la détection, du départ et du mouvement du tapis"
+
+[[dtms_gallery.items]]
+name = "Réglages sur la carte"
+text = "Quatre boutons permettent de régler les durées du cycle, la vitesse du tapis et la distance de détection de chaque capteur. La carte mémorise les choix après extinction."
+tags = ["LCD 20×4", "NVS"]
+img = "wash-options"
+alt = "Simulation du menu de réglage de la vitesse, du seuil et du mode de lavage"
+
 [open_source]
 index = "02 — Systèmes embarqués et IA"
 title = "Électronique, firmware et apprentissage automatique"

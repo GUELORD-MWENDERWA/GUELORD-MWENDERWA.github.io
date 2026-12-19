@@ -12,3 +12,6 @@
 | `shapes-*.webp` | Seven-class confusion matrix | [Source](https://github.com/GUELORD-MWENDERWA/PROJET-TUTORE-LSI-IA-L1) |
 | `tester-*.webp` | Relative error across three reference resistors | [Source](https://github.com/GUELORD-MWENDERWA/arduino-component-tester) |
 | `timer555-*.webp` | Output pulses and capacitor voltage at 687 Hz | [Source](https://github.com/GUELORD-MWENDERWA/electronics-toolkit) |
+| `pcb-sirene`, `pcb-lavage` | Component-side KiCad renders with incomplete 3D models | DTMS team, Goma |
+| `bell-app-*`, `bell-mobile-*` | School bell PWA with fictional school data | DTMS team, local emulator |
+| `wash-cycle`, `wash-options` | 20×4 LCD simulation | DTMS team, firmware preview |

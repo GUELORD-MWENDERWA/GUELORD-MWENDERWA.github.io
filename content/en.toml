@@ -144,6 +144,54 @@ project = "Edge AI"
 title = "A neural network on a microcontroller"
 text = "A 172-parameter model diagnoses motor faults on an ESP32, and a parity test proves that the firmware computes what the model learned in Python."
 
+[dtms_gallery]
+index = "Goma workshop"
+title = "Boards and interfaces built with DTMS"
+intro = "I worked with the DTMS team in Goma to design and build these circuit boards and their user interfaces. The KiCad renders, demo screens and LCD simulations illustrate our work. Source code and design files remain private."
+expand = "View full size"
+
+[[dtms_gallery.items]]
+name = "Automatic school bell"
+text = "The 144 × 104 mm two-layer board keeps the bell schedule on an ESP32. A DS3231 clock keeps time when the school is offline."
+tags = ["KiCad", "ESP32", "DS3231"]
+img = "pcb-sirene"
+alt = "Component-side rendering of the school bell PCB"
+
+[[dtms_gallery.items]]
+name = "Bell controls"
+text = "School staff can check the next bell, suspend ringing for the day or shift the schedule when plans change."
+tags = ["PWA", "Firebase"]
+img = "bell-app-en"
+alt = "Demo dashboard showing today’s bells and controls"
+
+[[dtms_gallery.items]]
+name = "Mobile scheduling"
+text = "Staff can adjust one day or a whole term. Holiday exceptions leave the regular weekly schedule intact."
+tags = ["PWA", "Mobile"]
+img = "bell-mobile-en"
+alt = "Mobile dashboard, schedules and school calendar"
+
+[[dtms_gallery.items]]
+name = "Model car wash controller"
+text = "An ESP32 on a single-sided board controls the conveyor, brushes, pumps and fan. Three ultrasonic sensors track the vehicle through the model."
+tags = ["KiCad", "ESP32", "HC-SR04"]
+img = "pcb-lavage"
+alt = "Car wash PCB rendering showing the display cutout"
+
+[[dtms_gallery.items]]
+name = "Wash progress"
+text = "Four lines guide the operator from positioning the car to the return trip. The display shows the measured distance before starting, then progress and time remaining."
+tags = ["LCD 20×4", "C++"]
+img = "wash-cycle"
+alt = "Simulated welcome, detection, countdown and conveyor screens"
+
+[[dtms_gallery.items]]
+name = "On-board settings"
+text = "Four buttons set stage durations, conveyor speed and individual detection thresholds. The controller saves these settings across power cycles."
+tags = ["LCD 20×4", "NVS"]
+img = "wash-options"
+alt = "Simulated menu for conveyor speed, sensor threshold and wash mode"
+
 [open_source]
 index = "02 — Embedded systems and AI"
 title = "Electronics, firmware and machine learning"
